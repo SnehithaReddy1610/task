@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TGS Bus RTC Application</title>
+</head>
+<body>
+    <center>
+        <fieldset style="width: 1000px; background-color: rgb(193, 217, 252);">
+
+            <img width= 100px; height = "100px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy7bP3U2BXQuBpvgNLIeOBxEZJ_jckvWtrT96eBLqoaA&s=10" alt="">
+            <h1 style="color: blue;">TELANGANA STATE BOARD TRANSPORT COPERATION</h1>
+            <h2 >TGS BUS RTC APPLICATION</h2>
+        </fieldset>
+        <fieldset style="width: 1000px;">
+            <legend style="background-color: blue; color: white; ">Application Details</legend>
+            <table border="0px" width="1000px" cellspacing=10px>
+                <tr>
+                    <td>
+                        <label for="name">Name:</label>
+                        
+                    </td>
+                    <td> </td>
+                    <td> <input type="name" name="name", id="name" pattern="[A-Z]+[a-z]+.{8,20}"></td>
+                   <td>  </td>
+                   <td>  </td>
+                    <td>
+                        <label for="name">Father's Name:</label>
+                        <td><input type="name" name="father", id="name" pattern="[A-Z]+[a-z]+.{8,20}"></td>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="date of birth">Date of Birth:</label>
+                        
+                    </td>
+                    <td> </td>
+                    <td> <input type="date" name="dob", id="date of birth"></td>
+                   <td>  </td>
+                   <td>  </td>
+                    <td>
+                        <label for="gender">Gender:</label>
+                    </td>
+                    <td><label for="female">female</label>
+                    <input type="radio" id="gender" name="female">
+                    <label for="male">male</label>
+                    <input type="radio" id="gender" name="male">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="age">Age as On:</label>
+                    </td>
+                    <td> </td>
+                    <td>
+                        <input type="submit" name="age" id="age" value="">
+                        <label for="">year(s)</label>
+                        <input type="submit" name="age" id="age" value="">
+                        <label for="">month(s)</label>
+                        <input type="submit" id="age" name="age" value="">
+                        <label for="">day(s)</label>
+                    </td>
+                    <td></td>
+                    <td></td>
+                    <td>
+                        <label for="adhar">Aadhaar No:</label>
+
+                    </td>
+                    <td>
+                        <input type="number" id="adhar" pattern="[0-9]+">
+                    </td>
+                </tr>
+
+                <tr>
+
+                    <td>
+                        <label for="Whatsap No">Whatsap No:</label>
+                    </td>
+                    <td></td>
+                    <td>
+                        <input type="number" id="Whatsap No" pattern="[0-9]+">
+                    </td>
+                    <td></td>
+                    <td></td>
+                    <td>
+                        <label for="email">Email Id:</label>
+                    </td>
+                    <td>
+                        <input type="email" id="email" pattern="[A-Z]+[a-z]+[0-9]@(gmail|outlook|yahoo|)\.(com|gov|in|at|env)">
+
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="photo">Photo</label>
+
+                    </td>
+                    <td></td>
+                    <td>
+                        <input type="file" id="photo">
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset style="width: 1000px;">
+            <legend style="background-color: blue; color: white;">Residential Address Details</legend>
+            <table border="0px" width="1000px" cellspacing="10px">
+                <tr>
+                    <td>
+                        <label for="address">Address:</label>
+                    </td>
+                    <td>
+                        <textarea pattern="[0-9]+[A-Z]+[a-z]+.{20}"></textarea>
+                    </td>
+                    <td></td>
+                    <td>
+                        <label for="district">District:</label>
+                    </td>
+                    <td>
+                        <label for="sample"></label>
+                        <select name="sample" id="sample">
+                            <option value="select">select</option>
+                            <option value="kamareddy">kamareddy</option>
+                            <option value="hyderabad">hyderabad</option>
+                            <option value="karimnagar">karimnagar</option>
+                            <option value="warangal">warangal</option>
+                            <option value="nizamabad">nizamabad</option>
+                            <option value="khammam">khammam</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="mandal">Mandal:</label>
+
+                    </td>
+                    <td>
+                        <label for="mandal"></label>
+                        <select name="sample" id="mandal">
+                        <option value="select">select</option>
+                        <option value="rajampet">rajampet</option>
+                        <option value="tadwai">tadwai</option>
+                        <option value="kamareddy">kamareddy</option>
+                        <option value="lingampally">lingampally</option>
+                        <option value="secunderabad">secunderabad</option>
+                        </select>
+                    </td>
+                    <td></td>
+                    <td>
+                        <label for="vill">Village:</label>
+                    </td>
+                    <td>
+                         <label for="name"></label>
+                    <select name="sample" id="name">
+                        <option value="select">select</option>
+                        <option value="argonda">argonda</option>
+                        <option value="deme">deme</option>
+                        <option value="sarampally">sarampally</option>
+                        <option value="kondapur">kondapur</option>
+                        <option value="reddypet">reddypet</option>
+                    </select>
+
+                    </td>
+                   
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="number">pincode:</label>
+                    </td>
+                    <td>
+                        <input type="number" name="number" id="number" pattern="[0-9]+">
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset style="width: 1000px;">
+            <legend style="background-color: blue; color: white;">Pass Type Details</legend>
+            <table border="0px" width="1000px" cellspacing="10px">
+                <tr>
+                    <td>
+                        <label for="city">City:</label>
+                    </td>
+                    <td>
+                        <label for="text"></label>
+                        <select  name="sam" id="text">
+                            <option value="select">select</option>
+                            <option value="Hyderabad">Hyderabad</option>
+                            <option value="kamareddy">kamareddy</option>
+                            <option value="karimnagar">karimnagar</option>
+                            <option value="warangal">warangal</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="samp">Pass Type</label>
+                    </td>
+                    <td>
+                        <label for="example"></label>
+                        <select name="" id="">
+                            <option value="option">select</option>
+                            <option value="option">GREATER BUS PASS</option>
+                            <option value="option">GENERAL ROUTE BASS PASS</option>
+                            <option value="option">ORDINARY BUS BUS</option>
+                            <option value="option">METRO BUS PASS</option>
+                            <option value="option">METRO DELUXE BUS PASS</option>
+
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="place">From place District</label>
+                    </td>
+                    <td>
+                        <select name="" id="">
+                            <option value="district">select</option>
+                            <option value="district">Hyderabad</option>
+                            <option value="district">kamareddy</option>
+                            <option value="district">warangal</option>
+                            <option value="karimnagar">karimnagar</option>
+                            <option value="khammam">khammam</option>
+                        </select>
+                    </td>
+                    <td></td>
+                    <td></td>
+                    <td>
+                        <td>
+                        <label for="place1">To place District</label>
+                    </td>
+                    <td>
+                        <select name="" id="">
+                            <option value="district1">select</option>
+                            <option value="district1">Hyderabad</option>
+                            <option value="district1">kamareddy</option>
+                            <option value="district1">warangal</option>
+                            <option value="karimnagar">karimnagar</option>
+                            <option value="khammam">khammam</option>
+                        </select>
+                    </td>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="from">From place:</label>
+
+                    </td>
+                    <td>
+                        <select name="" id="">
+                            <option value="select">select</option>
+                            <option value="place">argonda</option>
+                            <option value="place">rajampet</option>
+                            <option value="place">kondapur</option>
+                            <option value="place">reddypet</option>
+                            <option value="place">deme</option>
+                        </select>
+                    </td>
+                    <td></td>
+                    <td></td>
+                    <td>
+                        <td>
+                        <label for="to">To place</label>
+
+                    </td>
+                    <td>
+                        <select name="" id="">
+                            <option value="select">select</option>
+                            <option value="place1">argonda</option>
+                            <option value="place1">rajampet</option>
+                            <option value="place1">kondapur</option>
+                            <option value="place1">reddypet</option>
+                            <option value="place1">deme</option>
+                        </select>
+                    </td>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="ready">Route</label>
+                        <label style="color: red;">(From-Via-To)</label>
+                    </td>
+                    <td>
+                        <select>
+                            <option value="select">select</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+
+        </fieldset>
+
+        <fieldset style="width: 1000px;">
+            <legend style="background-color: blue; color: white;">Mode of Payment & Pass Collection</legend>
+            <table border="0px" width="1000px" cellspacing="10px">
+                <tr>
+                    <td>
+                        <label for="pay">Payment Mode:</label>
+                    </td>
+                    <td>
+                        <select name="" id="">
+                            <option value="select">Select payment Mode</option>
+                            <option value="select">Payment via cash at counter</option>
+                            <option value="select">Payment via online</option>
+                            <option value="select">Paymnent via QR Code</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="pass">Pass Delivery Mode:</label>
+                    </td>
+                    <td>
+                        <select name="" id="">
+                            <option value="select">Select Pass Delivery Mode</option>
+                            <option value="select">Delivery near counter</option>
+                            <option value="select">Delivery via courier</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="">Center at</label>
+                        <label for="">which you</label><br>
+                        <label for="">collect pass</label>
+                    </td>
+                    <td>
+                        <select name="" id="">
+                            <option value="text">select</option>
+                            <option value="text">EXPRESS HYDERABAD[29-07-26]</option>
+                            <option value="text">BUS DEPO KAMAREDDY[24-08-26]</option>
+                            <option value="text">DELEUX WARANGAL[10-09-26]</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+    </center>
+    <table>
+                <tbody>
+                    <tr>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+            <table>
+                <tbody>
+                    <tr>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+            <table>
+                <tbody>
+                    <tr>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+    <center>
+        <table>
+            <tbody>
+                <tr>
+                    <td>
+                        <fieldset style="width: 10px;">
+                            <h3 style="background-color: red; color: white;">Gs1016S</h3>
+
+                        </fieldset>
+                        <td>↻</td>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <table>
+            <tbody>
+                <tr>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+        <fieldset style="width: 50px;">
+            <input type="text">
+        </fieldset>
+    </center>
+    <table>
+        <tbody>
+            <tr>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+    <center>
+        <form action="./submit.html" method="get">
+            <input type="submit" value="submit">
+        </form>
+    </center>
+</body>
+</html>
